@@ -978,7 +978,24 @@ html[data-font=cormorant] .problem-item h3,html[data-font=cormorant] .service-me
 .service-grid .service-meta{flex:1 0 auto!important;}
 .service-grid .accordion-button{margin-top:auto!important;}
 }
-</style></head>
+</style><style>
+#method .step summary .step-title .method-hyphen{font-family:Arial,sans-serif;font-size:inherit;font-weight:400;letter-spacing:0;color:inherit;vertical-align:baseline;display:inline}
+@media screen and (max-width:760px){
+.header .menu-toggle{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:10px;flex-shrink:0}
+.header .menu-toggle span{width:26px;height:2px;margin:0;flex:none;transform:none!important;background:var(--ink)}
+#method .step summary{grid-template-columns:30px minmax(0,1fr) 20px;gap:9px;font-size:clamp(23px,6.1vw,29px)}
+#method .step summary .step-title{font-size:inherit!important;letter-spacing:-.025em;overflow-wrap:normal;white-space:normal!important}
+#documents .carousel,#documents .slider-track,#documents .document-slide,#documents .document-copy,#documents .document-preview{min-width:0;max-width:100%;box-sizing:border-box}
+#documents .document-slide{grid-template-columns:minmax(0,1fr);width:100%}
+#documents .document-preview{min-height:0;height:auto;padding:20px;overflow:hidden}
+#documents .document-preview img{display:block;width:100%;max-width:100%;height:auto;max-height:350px;object-fit:contain;min-width:0}
+#documents .document-copy{width:100%;padding:24px 20px 30px}
+#documents .document-copy h3{font-size:clamp(20px,5.5vw,32px);letter-spacing:-.025em;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#documents .document-copy .eyebrow,#documents .document-copy p{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#documents .document-copy .btn{max-width:100%;white-space:normal}
+}
+</style>
+</head>
 <body>
 <header class="header">
 <div class="wrap head-row">
@@ -986,7 +1003,7 @@ html[data-font=cormorant] .problem-item h3,html[data-font=cormorant] .service-me
 <nav aria-label="Основная навигация" class="nav" id="navigation">
 <a href="#about">Обо мне</a><a href="#services">Услуги</a><a href="#method">Подход</a><a href="#experience">Опыт</a><a href="#cases">Кейсы</a><a href="#faq">Вопросы</a><a href="#contact">Контакты</a>
 </nav>
-<button aria-controls="navigation" aria-expanded="false" aria-label="Открыть меню" class="menu-toggle"><span></span><span></span></button>
+<button aria-controls="navigation" aria-expanded="false" aria-label="Открыть меню" class="menu-toggle"><span></span><span></span><span></span></button>
 </div>
 <div aria-hidden="true" class="scrollbar"></div>
 </header>
@@ -1047,7 +1064,7 @@ html[data-font=cormorant] .problem-item h3,html[data-font=cormorant] .service-me
 <div class="accordion-panel" id="service2" inert=""><div class="panel-inner"><div class="panel-content"><p>Согласуем цели отделов, правила взаимодействия и ответственность за общий результат. Разбираем конфликты и определяем решения, которые команда может принимать самостоятельно.</p><p class="format">6 встреч по 2 часа, группа 3–9 человек.</p><button class="btn service-link" data-popup="" data-service="Эффективная команда" type="button">Обсудить задачу команды</button></div></div></div>
 </article>
 <article class="item reveal">
-<div class="service-meta"><span class="service-index">03</span><h3>Управляемая бизнес<span style="font-family:InterPreview,Arial,sans-serif">‑</span>система</h3><p>Найти причины сбоев и сократить ручное управление</p></div><button aria-controls="service3" aria-expanded="false" aria-label="Как работаем: Управляемая бизнес-система" class="accordion-button"><span>Как работаем</span><span aria-hidden="true" class="card-chevron"></span></button>
+<div class="service-meta"><span class="service-index">03</span><h3>Управляемая бизнес<span style="font-family:Arial,sans-serif;font-weight:400;display:inline;vertical-align:baseline">-</span>система</h3><p>Найти причины сбоев и сократить ручное управление</p></div><button aria-controls="service3" aria-expanded="false" aria-label="Как работаем: Управляемая бизнес-система" class="accordion-button"><span>Как работаем</span><span aria-hidden="true" class="card-chevron"></span></button>
 <div class="accordion-panel" id="service3" inert=""><div class="panel-inner"><div class="panel-content"><p>Анализируем цели, роли, структуру и процессы по методологии «Архитектура управляемости». Составляем карту возможностей и ограничений, сопровождаем внедрение изменений.</p><p class="format">Формат и план изменений — по итогам диагностики.</p><button class="btn service-link" data-popup="" data-service="Управляемая бизнес-система" type="button">Запросить диагностику</button></div></div></div>
 </article>
 <article class="item reveal">
@@ -1070,7 +1087,7 @@ html[data-font=cormorant] .problem-item h3,html[data-font=cormorant] .service-me
 <p class="eyebrow">Мой подход</p><h2>Как проходит<br/><span class="accent">работа</span></h2><p class="method-lead">Моя задача — не просто провести сессию, а помочь бизнесу начать действовать.</p><p>Соединяю стратегический взгляд, лучшие практики управления крупными проектами, развитие команд и внедрение изменений.</p><p>Поэтому начинаем не с выбора услуги, а с понимания вашей задачи.</p>
 </div>
 <div class="steps reveal delay" data-exclusive="">
-<details class="step" open=""><summary><span>01</span><span class="step-title">Экспресс<span class="straight-hyphen">‑</span>диагностика</span></summary><p>Разбираем ситуацию, возможности и ключевые ограничения. Согласуем задачу и критерии успеха.</p></details>
+<details class="step" open=""><summary><span>01</span><span class="step-title">Экспресс<span class="method-hyphen">-</span>диагностика</span></summary><p>Разбираем ситуацию, возможности и ключевые ограничения. Согласуем задачу и критерии успеха.</p></details>
 <details class="step"><summary><span>02</span>Выбор решения</summary><p>Определяем подходящий формат, приоритеты и план работы с учётом ситуации в компании.</p></details>
 <details class="step"><summary><span>03</span>Работа с командой</summary><p>Согласуем общее видение, цели, роли и ответственность. Переводим решения в конкретные действия.</p></details>
 <details class="step"><summary><span>04</span>Внедрение</summary><p>Сопровождаем реализацию договорённостей, отслеживаем прогресс и разбираем возникающие ограничения.</p></details>
